@@ -1,0 +1,31 @@
+{
+  "name": "dsh-session-delete",
+  "version": "1.5.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 插件：在会话「...」菜单中加入「删除对话」，永久删除会话日志、投影缓存与该对话对应的记忆。",
+  "license": "MIT",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "install.mjs",
+    "install.cmd",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  }
+}
